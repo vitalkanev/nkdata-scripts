@@ -45,6 +45,8 @@ def error_exit (
 	sys.exit(exit_code)
 
 def load_json_url (url):
+	print("[load_json_url] {}".format(url)) if os.getenv("NKD_DEBUG") != None else ''
+
 	try:
 		return json.loads(urllib.request.urlopen(url).read())
 	# mainly `urllib.error.URLError`, but can handle other exceptions

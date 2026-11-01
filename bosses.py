@@ -62,7 +62,7 @@ def list_bosses ():
 	for lists in load_json_url(url_bosslist)['body']:
 		my_boss = pretty_boss(lists['bossType'])
 
-		formatted_list += "{}[{}]{} {} {}{}{} on {}\n\t{}{} - {}{}\n".format(
+		formatted_list += "{}[{}]{} {} {}{}{} on {}{}\n\t{}{} - {}\n".format(
 			color_lightblack,
 			lists['id'],
 			color_reset,
@@ -70,11 +70,11 @@ def list_bosses ():
 			color_bold,
 			my_boss,
 			color_reset,
+			color_italic,
 			pretty_map(load_json_url("{}/{}/metadata/standard".format(url_bosslist, lists['id']))['body']['map']),
-			color_lightblack,
+			color_reset,
 			pretty_event_time(lists['start']),
 			pretty_event_time(lists['end']),
-			color_reset
 		)
 
 	print(formatted_list)

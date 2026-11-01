@@ -41,7 +41,7 @@ def list_races ():
 	formatted_list = ""
 
 	for races_list in load_json_url(url_racelist)['body']:
-		formatted_list += "{}[{}]{} {}{}{} at {}{}{}\n\t{}{} - {}{}\n".format(
+		formatted_list += "{}[{}]{} {}{}{} at {}{}{}\n\t{} - {}\n".format(
 			color_lightblack,
 			races_list['id'],
 			color_reset,
@@ -51,10 +51,8 @@ def list_races ():
 			color_italic,
 			pretty_map(load_json_url("{}/{}/metadata".format(url_racelist, races_list['id']))['body']['map']),
 			color_reset,
-			color_lightblack,
 			pretty_event_time(races_list['start']),
 			pretty_event_time(races_list['end']),
-			color_reset
 		)
 
 	print(formatted_list)
