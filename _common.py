@@ -104,6 +104,7 @@ def pretty_tower (a_tower):
 		case 'MonkeyVillage':     return "Village"
 		case 'EngineerMonkey':    return "Engineer"
 		case 'BeastHandler':      return "Beast"
+		case 'Bloonscrapper':     return "Scrapper"
 		### Single-word heroes and towers - Geraldo, Desperado, Mermonkey, etc. ###
 		case _:                   return a_tower
 
@@ -129,6 +130,7 @@ def pretty_map (map):
 		case 'EndOfTheRoad':     return "End of the Road"
 		case 'SkullTweak':       return "Skull Tweak"
 		### INTERMEDIATE ###
+		case 'ScrapyardDerby':   return "Scrapyard Derby"
 		case 'LostCrevasse':     return "Lost Crevasse"
 		case 'LuminousCove':     return "Luminous Cove"
 		case 'SulfurSprings':    return "Sulfur Springs"
@@ -233,8 +235,7 @@ tower_sort_order = {
     'MonkeyVillage': 42,
     'EngineerMonkey': 43,
     'BeastHandler': 44,
-	### Unused towers ###
-	'Bloonscrapper': 99999
+	'Bloonscrapper': 45
 }
 
 # https://www.darrelherbst.com/post/2016-03-05-python-format-seconds-to-time-with-milliseconds/
