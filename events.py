@@ -6,7 +6,7 @@ url_events = "https://data.ninjakiwi.com/btd6/events"
 
 def pretty_eventtype (event):
 	match event:
-		case 'ct': return "CT"
+		case 'ct':               return "CT"
 		case 'bossBloon':        return "Boss"
 		case 'raceEvent':        return "Race"
 		case 'odysseyEvent':     return "Odyssey"
@@ -18,10 +18,10 @@ def pretty_eventtype (event):
 def return_if_url (url, evtype):
 	def evscript (x):
 		match x:
-			case 'bossBloon': return "bosses.py"
-			case 'raceEvent': return "races.py"
+			case 'bossBloon':    return "bosses.py"
+			case 'raceEvent':    return "races.py"
 			case 'odysseyEvent': return "odysseys.py"
-			case 'ct': return 'ct.py'
+			case 'ct':           return 'ct.py'
 
 	if url != None:
 		event_id = re.sub(r'^.*id=', '', url)
