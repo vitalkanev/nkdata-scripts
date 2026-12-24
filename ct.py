@@ -46,16 +46,14 @@ Script developed by vitalkanev
 
 def list_ct_events ():
 	for lists in load_json_url(url_ctbase)['body']:
-		print("{}[{}]{} {} - {}\n\t{}{} teams, {} players{}".format(
+		print("{}[{}]{} {} - {}\n\t{} teams, {} players".format(
 			color_lightblack,
 			lists['id'],
 			color_reset,
 			pretty_event_time(lists['start']),
 			pretty_event_time(lists['end']),
-			color_lightblack,
 			lists['totalScores_team'],
 			lists['totalScores_player'],
-			color_reset
 		))
 	
 	print("{}\nTo get information about a specific event, add the ID inside the square brackets, followed by either 'tiles', 'players' or 'teams'.{}".format(color_italic, color_reset))
