@@ -53,7 +53,7 @@ def list_ct_events ():
 			pretty_event_time(lists['start']),
 			pretty_event_time(lists['end']),
 			lists['totalScores_team'],
-			lists['totalScores_player'],
+			lists['totalScores_player']
 		))
 	
 	print("{}\nTo get information about a specific event, add the ID inside the square brackets, followed by either 'tiles', 'players' or 'teams'.{}".format(color_italic, color_reset))
